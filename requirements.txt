@@ -4,6 +4,4 @@
 # - meeting-app/backend/package.json
 # - meeting-app/frontend/package.json
 #
-# To install dependencies, run:
-#   npm install
-# in each directory containing a package.json file.
+

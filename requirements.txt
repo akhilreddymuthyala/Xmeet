@@ -1,0 +1,9 @@
+# This is a Node.js project, not a Python project.
+# Dependencies are managed via package.json files in each subdirectory:
+# - app/package.json
+# - meeting-app/backend/package.json
+# - meeting-app/frontend/package.json
+#
+# To install dependencies, run:
+#   npm install
+# in each directory containing a package.json file.
